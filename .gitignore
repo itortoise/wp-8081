@@ -1,0 +1,7 @@
+/wp-config.php
+/.htaccess
+/wp-content/upgrade/
+/wp-content/backups/
+*.log
+Thumbs.db
+.DS_Store
