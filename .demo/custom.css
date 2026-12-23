@@ -1,0 +1,37 @@
+:root {
+  --theme-palette-color-1: #145BDB;
+}
+body.page-id-__HOME_ID__ .hero-section {
+  display: none !important;
+}
+.wp-block-cover h1 {
+  letter-spacing: -0.02em;
+}
+.wp-block-cover .wp-block-buttons .wp-block-button:first-child .wp-block-button__link {
+  background-color: #145BDB !important;
+  border-color: #145BDB !important;
+  color: #ffffff !important;
+}
+.wp-block-cover .wp-block-buttons .is-style-outline .wp-block-button__link {
+  background-color: transparent !important;
+  border-color: rgba(255, 255, 255, 0.85) !important;
+  color: #ffffff !important;
+}
+.woocommerce ul.products li.product,
+.woocommerce-page ul.products li.product {
+  border-radius: 14px;
+}
+.woocommerce div.product .product_title {
+  letter-spacing: -0.015em;
+}
+.ct-footer-copyright {
+  display: none !important;
+}
+body {
+  overflow-x: clip;
+}
+.wp-block-latest-posts__featured-image img,
+.wp-block-latest-posts img {
+  max-width: 100%;
+  height: auto;
+}
